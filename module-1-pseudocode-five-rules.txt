@@ -1,0 +1,37 @@
+Five Rules of Pseudocode
+Module 1 Assignment - Installing and experimenting with the development tools
+SDEV 120 - Computing Logic
+
+Source: "Pseudocode: An Introduction" - the pseudocode reference material for
+Module 1 (the same material as the course's "Learning to Write Pseudocode"
+video series, Video 1: "What is Pseudocode? An Introduction").
+
+1. Write only one statement per line.
+   Each statement in your pseudocode should express just one action for the
+   computer. If the task list is properly drawn, then in most cases each task
+   will correspond to one line of pseudocode.
+
+2. Capitalize initial keyword.
+   The first keyword of a statement is written in capital letters. The
+   keywords used are few: READ, WRITE, IF, ELSE, ENDIF, WHILE, ENDWHILE,
+   REPEAT, UNTIL. Input keywords include READ, OBTAIN, GET; output keywords
+   include PRINT, DISPLAY, SHOW; compute keywords include COMPUTE, CALCULATE,
+   DETERMINE; other keywords include SET, INIT, INCREMENT, BUMP.
+
+3. Indent to show hierarchy.
+   Each design structure uses a particular indentation pattern. SEQUENCE: keep
+   statements that are stacked in sequence all starting in the same column.
+   SELECTION: indent the statements that fall inside the selection structure,
+   but not the keywords that form the selection. LOOPING: indent the
+   statements that fall inside the loop, but not the keywords that form the
+   loop.
+
+4. End multiline structures.
+   Every multiline structure is closed with an ending keyword, and the ending
+   keyword always lines up with the keyword that started the structure. For
+   example, IF/ELSE is closed with ENDIF, and WHILE is closed with ENDWHILE.
+
+5. Keep statements language independent.
+   Resist the urge to write in whatever programming language you are most
+   comfortable with. Pseudocode should describe the logic in plain English so
+   it can be turned into code in any language.
